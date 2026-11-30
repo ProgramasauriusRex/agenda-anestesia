@@ -1,15 +1,18 @@
 # Agenda — Anestesiología, Cuidados Críticos y Dolor
 
-Generada el 23/11/2026 · 7 eventos
+Generada el 30/11/2026 · 10 eventos
 
 | Título | Fechas | Lugar | Entidad organizadora |
 |---|---|---|---|
-| [Curso práctico de Ecocardiografía](https://www.comcordoba.com/curso-practico-de-ecocardiografia/) | 22 noviembre 2026 | Madrid | Colegio de Médicos de Córdoba |
-| [Curso práctico de Ecocardiografía](https://comsalamanca.es/formacion/151268-curso-practico-de-ecocardiografia) | 22 noviembre 2026 | Salamanca | Colegio de Médicos de Salamanca |
-| [Nuevo curso de ecografía clínica en Pediatría los días en Burgos](https://www.combu.es/noticias/combu/actualidad/nuevo-curso-de-ecografia-clinica-en-pediatria-los-dias-23-y-24-de-noviembre-en-burgos/) | 23-24 noviembre 2026 | Burgos | Colegio de Médicos de Burgos |
-| [Jornada Balear de Anestesiología](http://www.sbartd.es/jornada.html) | 27 noviembre 2026 | Palma | SBARTD (Baleares) |
+| [El agua que llega al paciente: de la muestra puntual a la vigilancia continua de la red hospitalaria](https://hospitecnia.com/instalaciones/fontaneria/agua-muestra-puntual-vigilancia-continua) | 28 noviembre 2026 | Vigo | Hospitecnia — Agenda |
 | [XIX Jornada Anual de Seguridad del Paciente Crítico](https://semicyuc.org/2026/10/xix-jornada-anual-de-seguridad-del-paciente-critico/) | 2 diciembre 2026 | Madrid | SEMICYUC |
+| [V Curso de Donación en Asistolia Pediátrica y Perfusión de Órganos Ex Situ](https://www.aep.es/novedades/141/V Curso de Donación en Asistolia Pediátrica y Perfusión de Órganos Ex Situ) | 2-4 diciembre 2026 | Madrid | AEP — Perfusionistas (circulación extracorpórea) |
+| [Ceafa y SECPAL dedicarán la última sesión del año sobre cuidados paliativos en demencias a los aspectos éticos y…](https://www.secpal.org/ceafa-y-secpal-dedicaran-la-ultima-sesion-del-ano-sobre-cuidados-paliativos-en-demencias-a-los-aspectos-eticos-y-asistenciales-de-la-atencion-al-final-de-la-vida/) | 2 diciembre 2026 | Online | SECPAL |
 | [Dolor crónico con perspectiva de género: De la evidencia a la práctica clínica](https://formaciondolor.com/evento/dolor-cronico-con-perspectiva-de-genero-de-la-evidencia-a-la-practica-clinica/) | 10 diciembre 2026 | Online | Formación SED |
+| [Curso del Colegio: Ecografía de Urgencias](https://www.medicoslaspalmas.es/index.php/agenda/month.calendar/2026/12/14/-) | 14 diciembre 2026 | Las Palmas | Colegio de Médicos de Las Palmas |
+| [Tres nuevos cursos de ecografía clínica en diciembre en Aranda de Duero](https://www.combu.es/noticias/combu/actualidad/tres-nuevos-cursos-de-ecografia-clinica-en-diciembre-en-aranda-de-duero/) | 14-16 diciembre 2026 | Burgos | Colegio de Médicos de Burgos |
 | [Curso de Soporte Vital Básico (SVB) y DEA](https://commalaga.com/formacion-commalaga/curso-de-soporte-vital-basico-svb-y-dea-16-de-diciembre/) | 16 diciembre 2026 | Málaga | Colegio de Médicos de Málaga |
+| [XIX Jornada Anual de Seguridad del Paciente Crítico, Proyectos Zero: pasado, presente y futuro](https://icoma.eus/events/xix-jornada-anual-de-seguridad-del-paciente-critico-proyectos-zero-pasado-presente-y-futuro/) | 19 diciembre 2026 | Vitoria-Gasteiz | Colegio de Médicos de Álava |
+| [Curso de Soporte Vital Inmediato](https://lafe.san.gva.es/es/agenda-la-fe/-/asset_publisher/eCmYpoQZHLdl/content/curs-de-suport-vital-immediat?p_r_p_assetEntryId=220553179&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_eCmYpoQZHLdl_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_eCmYpoQZHLdl_urlTitle=curs-de-suport-vital-immediat&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_eCmYpoQZHLdl_redirect=https%3A%2F%2Flafe.san.gva.es%2Fes%2Fagenda-la-fe%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_eCmYpoQZHLdl%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D220553179%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_eCmYpoQZHLdl_cur%3D0%26p_r_p_resetCur%3Dfalse) | 27 diciembre 2026 | Valencia | H. U. i Politècnic La Fe — agenda |
 
 > Verificar cada evento en la web oficial antes de publicar: los rastreadores capturan fechas desactualizadas cuando el organizador las cambia.
