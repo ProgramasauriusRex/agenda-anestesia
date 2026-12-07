@@ -109,7 +109,7 @@
   "via": "feed",
   "id": "007261812d90b9",
   "descubierto": "2026-09-21",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "481e5cab44c32b": {
   "titulo": "ESICM Lives Forum",
@@ -123,7 +123,7 @@
   "via": "feed",
   "id": "481e5cab44c32b",
   "descubierto": "2026-09-21",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "c1db2609e049e6": {
   "titulo": "Las IV Jornadas Sempal para Residentes ‘Medicina Paliativa, un enfoque imprescindible’ continúan el en Dénia",
@@ -151,7 +151,7 @@
   "via": "feed",
   "id": "8ceaeb09319dd4",
   "descubierto": "2026-09-28",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "78b1da9a6e5102": {
   "titulo": "Lee la carta",
@@ -165,7 +165,7 @@
   "via": "html",
   "id": "78b1da9a6e5102",
   "descubierto": "2026-09-28",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "9cbb9883390004": {
   "titulo": "Programa del VIII Congreso Aragonés SADARTD",
@@ -179,7 +179,7 @@
   "via": "ficha",
   "id": "9cbb9883390004",
   "descubierto": "2026-09-28",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "37ad718314615c": {
   "titulo": "Curso SVA Semipresencial del PNRCP-SEMICYUC",
@@ -207,7 +207,7 @@
   "via": "html",
   "id": "888f21e87583e1",
   "descubierto": "2026-10-05",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "4dc46c1544c3e7": {
   "titulo": "Principios Teóricos de Ecografía Clínica en Urgencias",
@@ -305,7 +305,7 @@
   "via": "html",
   "id": "6303259cd7815c",
   "descubierto": "2026-10-19",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "6693297ca58441": {
   "titulo": "Automatrícula",
@@ -319,7 +319,7 @@
   "via": "html",
   "id": "6693297ca58441",
   "descubierto": "2026-10-19",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "73c900fe79a469": {
   "titulo": "¡Reserva la fecha!",
@@ -333,7 +333,7 @@
   "via": "html",
   "id": "73c900fe79a469",
   "descubierto": "2026-10-19",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "3ae9bd4690903c": {
   "titulo": "XXIV Congreso en Vigo",
@@ -347,7 +347,7 @@
   "via": "html",
   "id": "3ae9bd4690903c",
   "descubierto": "2026-10-19",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "3caf04d4c84cec": {
   "titulo": "17º Congreso Nacional Cirugía Mayor Ambulatoria",
@@ -361,7 +361,7 @@
   "via": "html",
   "id": "3caf04d4c84cec",
   "descubierto": "2026-10-19",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "bcdce8d25ba7bc": {
   "titulo": "XVI Congreso de la Sociedad del Dolor Palacio de Congresos Zaragoza",
@@ -375,7 +375,7 @@
   "via": "html",
   "id": "bcdce8d25ba7bc",
   "descubierto": "2026-10-19",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "78bd79d76d6166": {
   "titulo": "SOVAMICYUC con el “Día Internacional de la Reanimación Cardiopulmonar”",
@@ -389,7 +389,7 @@
   "via": "feed",
   "id": "78bd79d76d6166",
   "descubierto": "2026-10-19",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "09b0749fb4cd8a": {
   "titulo": "Las IV Jornadas Sempal para Residentes arrancarán en Bilbao",
@@ -431,7 +431,7 @@
   "via": "html",
   "id": "6e400d523fa737",
   "descubierto": "2026-10-19",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "b0ec17c31c129b": {
   "titulo": "Cuidados Paliativos (Online) (IV Edición) a distancia 60 ECTS Preinscripción abierta",
@@ -473,21 +473,7 @@
   "via": "feed",
   "id": "1f5414d3400374",
   "descubierto": "2026-10-26",
-  "ultima_vez": "2026-11-30"
- },
- "f44e5592e8fdca": {
-  "titulo": "XIX Jornada Anual de Seguridad del Paciente Crítico",
-  "fecha_texto": "2 de diciembre de 2026",
-  "inicio": "2026-12-02",
-  "fin": "2026-12-02",
-  "lugar": "Madrid",
-  "entidad": "SEMICYUC",
-  "url": "https://semicyuc.org/2026/10/xix-jornada-anual-de-seguridad-del-paciente-critico/",
-  "ambito": "criticos",
-  "via": "ficha",
-  "id": "f44e5592e8fdca",
-  "descubierto": "2026-10-26",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "00cbddd4b76d04": {
   "titulo": "XV Congreso de la Sociedad Murciana de Medicina Intensiva y Unidades Coronarias (Somiuc)",
@@ -515,7 +501,7 @@
   "via": "feed",
   "id": "ce038c5a87a533",
   "descubierto": "2026-10-26",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "0c9bc733d55d55": {
   "titulo": "Galicia e o Norte de Portugal no marco do proxecto IntegraSaúde reforzan a cooperación transfronteiriza na atención ás…",
@@ -543,7 +529,7 @@
   "via": "html",
   "id": "2e9aac607c9cbd",
   "descubierto": "2026-11-02",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "f4f23500effb69": {
   "titulo": "XVII curso de estimulacion cardiaca",
@@ -585,7 +571,7 @@
   "via": "feed",
   "id": "69381f2d46dbc2",
   "descubierto": "2026-11-02",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "ec4e6722b467fe": {
   "titulo": "La UGR forma a futuros médicos en Soporte Vital Avanzado mediante simulación clínica de alta fidelidad",
@@ -627,7 +613,7 @@
   "via": "html",
   "id": "1031768a1689d6",
   "descubierto": "2026-11-09",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "0bdfe0ed8f4946": {
   "titulo": "Más de 200 ciudadanos realizaron talleres de Reanimación Cardiopulmonar organizados por el COM Cantabria y el…",
@@ -655,7 +641,7 @@
   "via": "ficha",
   "id": "faddfcefb2e6fd",
   "descubierto": "2026-11-16",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "d3614945c81ae8": {
   "titulo": "XIX Jornada Anual de Seguridad del Paciente Crítico, Proyectos Zero: pasado, presente y futuro",
@@ -683,7 +669,7 @@
   "via": "feed",
   "id": "a5b5d6a25f1358",
   "descubierto": "2026-11-23",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "6d5e3109d3fe3b": {
   "titulo": "Dolor crónico con perspectiva de género: De la evidencia a la práctica clínica",
@@ -697,7 +683,7 @@
   "via": "html",
   "id": "6d5e3109d3fe3b",
   "descubierto": "2026-11-23",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "a0d4825bba0b63": {
   "titulo": "La soledad del enfermo centra una nueva sesión del Aula Moscati en el Colegio de Médicos de Sevilla",
@@ -739,7 +725,7 @@
   "via": "html",
   "id": "09011e9f122538",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "d1a624f6cbd773": {
   "titulo": "Curso de Soporte Vital Inmediato",
@@ -753,7 +739,7 @@
   "via": "html",
   "id": "d1a624f6cbd773",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "177a60796764e6": {
   "titulo": "XI Curso Hands On de Ecografía Básica",
@@ -767,7 +753,7 @@
   "via": "ficha",
   "id": "177a60796764e6",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "08ebdf5d79dc42": {
   "titulo": "XII Curso Hands On de Ecografía Básica",
@@ -781,7 +767,7 @@
   "via": "ficha",
   "id": "08ebdf5d79dc42",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "a278a996ead508": {
   "titulo": "Curso del Colegio: Ecografía de Urgencias",
@@ -809,7 +795,7 @@
   "via": "ficha",
   "id": "29435522d42ea9",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "e3e09be0903bff": {
   "titulo": "Curso Actualizaciones en Anestesiología 2027",
@@ -823,7 +809,7 @@
   "via": "html",
   "id": "e3e09be0903bff",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "04ecd46578c839": {
   "titulo": "Curso de Soporte Vital Avanzado Recertificación",
@@ -837,21 +823,7 @@
   "via": "html",
   "id": "04ecd46578c839",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
- },
- "cf65f9569ee87f": {
-  "titulo": "Programa VII Curso Eco Pulmonar Seneo 2026v0.pdf",
-  "fecha_texto": "14 y 15 de mayo",
-  "inicio": "2027-05-14",
-  "fin": "2027-05-15",
-  "lugar": "",
-  "entidad": "SENeo — Neonatología (intensivos neonatales)",
-  "url": "https://seneo.es/images/site/CURSOS/2026/PROGRAMA_VII_CURSO_ECO_PULMONAR_SENEO_2026v0.pdf",
-  "ambito": "criticos",
-  "via": "html",
-  "id": "cf65f9569ee87f",
-  "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "a7b57b83214b96": {
   "titulo": "La SEMICYUC en el Congreso de la ESICM #LIVES2026",
@@ -865,7 +837,7 @@
   "via": "ficha",
   "id": "a7b57b83214b96",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "d83f3cfb14e4ee": {
   "titulo": "II Congreso Internacional de Oncohematología Crítica",
@@ -879,7 +851,7 @@
   "via": "html",
   "id": "d83f3cfb14e4ee",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "de461436b41c31": {
   "titulo": "XVI Curso Avanzado de Ventilación Mecánica Ventibarna 2027",
@@ -893,7 +865,7 @@
   "via": "html",
   "id": "de461436b41c31",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "57072484ec3706": {
   "titulo": "Curso de Soporte Vital Básico (SVB) y DEA — plazas agotadas",
@@ -907,7 +879,7 @@
   "via": "html",
   "id": "57072484ec3706",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "1e94249c647b50": {
   "titulo": "XII Curso Hands On de Ecografía Básica en Medicina Intensiva",
@@ -921,7 +893,7 @@
   "via": "html",
   "id": "1e94249c647b50",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "30096d37706131": {
   "titulo": "XIII Curso Hands On de Ecografía Básica en Medicina Intensiva",
@@ -935,7 +907,7 @@
   "via": "html",
   "id": "30096d37706131",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "c257503e79c423": {
   "titulo": "Taller práctico de iniciación a la ecografía pulmonar el en Burgos",
@@ -949,7 +921,7 @@
   "via": "feed",
   "id": "c257503e79c423",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "154dcfb1b56375": {
   "titulo": "Tres nuevos cursos de ecografía clínica en diciembre en Aranda de Duero",
@@ -963,21 +935,7 @@
   "via": "feed",
   "id": "154dcfb1b56375",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
- },
- "e58806ea22406e": {
-  "titulo": "V Curso de Donación en Asistolia Pediátrica y Perfusión de Órganos Ex Situ",
-  "fecha_texto": "del 2 al 4 de diciembre de 2026",
-  "inicio": "2026-12-02",
-  "fin": "2026-12-04",
-  "lugar": "Madrid",
-  "entidad": "AEP — Perfusionistas (circulación extracorpórea)",
-  "url": "https://www.aep.es/novedades/141/V Curso de Donación en Asistolia Pediátrica y Perfusión de Órganos Ex Situ",
-  "ambito": "anestesia",
-  "via": "html",
-  "id": "e58806ea22406e",
-  "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "da8442f861a91b": {
   "titulo": "SEDAR impulsa la formación escolar en reanimación cardiopulmonar a escala nacional",
@@ -1005,7 +963,7 @@
   "via": "html",
   "id": "a23e5d082ba350",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "fc4571f7415dd9": {
   "titulo": "XIX Jornada Anual de Seguridad del Paciente Crítico, Proyectos Zero: pasado, presente y futuro",
@@ -1021,20 +979,6 @@
   "descubierto": "2026-11-30",
   "ultima_vez": "2026-11-30"
  },
- "11d6a768861e82": {
-  "titulo": "El agua que llega al paciente: de la muestra puntual a la vigilancia continua de la red hospitalaria",
-  "fecha_texto": "28/11/2026",
-  "inicio": "2026-11-28",
-  "fin": "2026-11-28",
-  "lugar": "Vigo",
-  "entidad": "Hospitecnia — Agenda",
-  "url": "https://hospitecnia.com/instalaciones/fontaneria/agua-muestra-puntual-vigilancia-continua",
-  "ambito": "mixto",
-  "via": "feed",
-  "id": "11d6a768861e82",
-  "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
- },
  "0fe393d59b39be": {
   "titulo": "II Curso Online de Actualización en el abordaje práctico de la analgesia, la sedación y el delirium en UCI",
   "fecha_texto": "12 de octubre",
@@ -1047,21 +991,7 @@
   "via": "ficha",
   "id": "0fe393d59b39be",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
- },
- "82cf31fda77ca2": {
-  "titulo": "Ceafa y SECPAL dedicarán la última sesión del año sobre cuidados paliativos en demencias a los aspectos éticos y…",
-  "fecha_texto": "2 de diciembre",
-  "inicio": "2026-12-02",
-  "fin": "2026-12-02",
-  "lugar": "Online",
-  "entidad": "SECPAL",
-  "url": "https://www.secpal.org/ceafa-y-secpal-dedicaran-la-ultima-sesion-del-ano-sobre-cuidados-paliativos-en-demencias-a-los-aspectos-eticos-y-asistenciales-de-la-atencion-al-final-de-la-vida/",
-  "ambito": "dolor",
-  "via": "feed",
-  "id": "82cf31fda77ca2",
-  "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
  },
  "a9f1394e340bf0": {
   "titulo": "El personal de los Colegios Profesionales Sanitarios de La Rioja actualiza su formación en Soporte Vital Básico y DESA",
@@ -1075,6 +1005,90 @@
   "via": "feed",
   "id": "a9f1394e340bf0",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
+  "ultima_vez": "2026-12-07"
+ },
+ "57280d19718765": {
+  "titulo": "Webinar Acep/semes/flame",
+  "fecha_texto": "14 de diciembre 2026",
+  "inicio": "2026-12-14",
+  "fin": "2026-12-14",
+  "lugar": "Online",
+  "entidad": "SEMES",
+  "url": "https://www.semes.org/evento/webinar-acep-semes-flame-11/",
+  "ambito": "criticos",
+  "via": "ficha",
+  "id": "57280d19718765",
+  "descubierto": "2026-12-07",
+  "ultima_vez": "2026-12-07"
+ },
+ "7d91274d3ffebf": {
+  "titulo": "37º Congreso Nacional de SEMES",
+  "fecha_texto": "del 2 al 4 de junio de 2027",
+  "inicio": "2027-06-02",
+  "fin": "2027-06-04",
+  "lugar": "Alicante",
+  "entidad": "SEMES",
+  "url": "https://www.semes.org/evento/37o-congreso-nacional-de-semes/",
+  "ambito": "criticos",
+  "via": "ficha",
+  "id": "7d91274d3ffebf",
+  "descubierto": "2026-12-07",
+  "ultima_vez": "2026-12-07"
+ },
+ "be21a2a9356b04": {
+  "titulo": "XIX Jornada Anual de Seguridad del Paciente Crítico",
+  "fecha_texto": "10 febrero 2027 - 12 febrero 2027",
+  "inicio": "2027-02-10",
+  "fin": "2027-02-12",
+  "lugar": "Madrid",
+  "entidad": "SEMICYUC",
+  "url": "https://semicyuc.org/2026/10/xix-jornada-anual-de-seguridad-del-paciente-critico/",
+  "ambito": "criticos",
+  "via": "ficha",
+  "id": "be21a2a9356b04",
+  "descubierto": "2026-12-07",
+  "ultima_vez": "2026-12-07"
+ },
+ "7365f20634ef63": {
+  "titulo": "XIV Curso Hands On de Ecografía Básica en Medicina Intensiva",
+  "fecha_texto": "20 mayo 2027",
+  "inicio": "2027-05-20",
+  "fin": "2027-05-20",
+  "lugar": "",
+  "entidad": "SEMICYUC",
+  "url": "https://semicyuc.org/event/xiv-curso-hands-on-de-ecografia-basica-en-medicina-intensiva/",
+  "ambito": "criticos",
+  "via": "html",
+  "id": "7365f20634ef63",
+  "descubierto": "2026-12-07",
+  "ultima_vez": "2026-12-07"
+ },
+ "98e853b4deaca3": {
+  "titulo": "Cuidados Paliativos (Online) (IV Edición) a distancia 60 ECTS Preinscripción y Matrícula abiertas",
+  "fecha_texto": "11/02/2027",
+  "inicio": "2027-02-11",
+  "fin": "2027-02-11",
+  "lugar": "Online",
+  "entidad": "U. de Sevilla — Centro de Formación Permanente",
+  "url": "https://cfp.us.es/cursos/oferta-2026/TP/cuidados-paliativos-online/7234",
+  "ambito": "mixto",
+  "via": "ficha",
+  "id": "98e853b4deaca3",
+  "descubierto": "2026-12-07",
+  "ultima_vez": "2026-12-07"
+ },
+ "b10a8b54d5c97e": {
+  "titulo": "Ceafa y SECPAL dedicarán la última sesión del año sobre cuidados paliativos en demencias a los aspectos éticos y…",
+  "fecha_texto": "2 de diciembre",
+  "inicio": "2027-12-02",
+  "fin": "2027-12-02",
+  "lugar": "Online",
+  "entidad": "SECPAL",
+  "url": "https://www.secpal.org/ceafa-y-secpal-dedicaran-la-ultima-sesion-del-ano-sobre-cuidados-paliativos-en-demencias-a-los-aspectos-eticos-y-asistenciales-de-la-atencion-al-final-de-la-vida/",
+  "ambito": "dolor",
+  "via": "feed",
+  "id": "b10a8b54d5c97e",
+  "descubierto": "2026-12-07",
+  "ultima_vez": "2026-12-07"
  }
 }

@@ -1,14 +1,11 @@
 # Agenda — Anestesiología, Cuidados Críticos y Dolor
 
-Generada el 30/11/2026 · 10 eventos
+Generada el 07/12/2026 · 7 eventos
 
 | Título | Fechas | Lugar | Entidad organizadora |
 |---|---|---|---|
-| [El agua que llega al paciente: de la muestra puntual a la vigilancia continua de la red hospitalaria](https://hospitecnia.com/instalaciones/fontaneria/agua-muestra-puntual-vigilancia-continua) | 28 noviembre 2026 | Vigo | Hospitecnia — Agenda |
-| [XIX Jornada Anual de Seguridad del Paciente Crítico](https://semicyuc.org/2026/10/xix-jornada-anual-de-seguridad-del-paciente-critico/) | 2 diciembre 2026 | Madrid | SEMICYUC |
-| [V Curso de Donación en Asistolia Pediátrica y Perfusión de Órganos Ex Situ](https://www.aep.es/novedades/141/V Curso de Donación en Asistolia Pediátrica y Perfusión de Órganos Ex Situ) | 2-4 diciembre 2026 | Madrid | AEP — Perfusionistas (circulación extracorpórea) |
-| [Ceafa y SECPAL dedicarán la última sesión del año sobre cuidados paliativos en demencias a los aspectos éticos y…](https://www.secpal.org/ceafa-y-secpal-dedicaran-la-ultima-sesion-del-ano-sobre-cuidados-paliativos-en-demencias-a-los-aspectos-eticos-y-asistenciales-de-la-atencion-al-final-de-la-vida/) | 2 diciembre 2026 | Online | SECPAL |
 | [Dolor crónico con perspectiva de género: De la evidencia a la práctica clínica](https://formaciondolor.com/evento/dolor-cronico-con-perspectiva-de-genero-de-la-evidencia-a-la-practica-clinica/) | 10 diciembre 2026 | Online | Formación SED |
+| [Webinar Acep/semes/flame](https://www.semes.org/evento/webinar-acep-semes-flame-11/) | 14 diciembre 2026 | Online | SEMES |
 | [Curso del Colegio: Ecografía de Urgencias](https://www.medicoslaspalmas.es/index.php/agenda/month.calendar/2026/12/14/-) | 14 diciembre 2026 | Las Palmas | Colegio de Médicos de Las Palmas |
 | [Tres nuevos cursos de ecografía clínica en diciembre en Aranda de Duero](https://www.combu.es/noticias/combu/actualidad/tres-nuevos-cursos-de-ecografia-clinica-en-diciembre-en-aranda-de-duero/) | 14-16 diciembre 2026 | Burgos | Colegio de Médicos de Burgos |
 | [Curso de Soporte Vital Básico (SVB) y DEA](https://commalaga.com/formacion-commalaga/curso-de-soporte-vital-basico-svb-y-dea-16-de-diciembre/) | 16 diciembre 2026 | Málaga | Colegio de Médicos de Málaga |
