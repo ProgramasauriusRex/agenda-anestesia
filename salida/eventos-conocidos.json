@@ -109,7 +109,7 @@
   "via": "feed",
   "id": "007261812d90b9",
   "descubierto": "2026-09-21",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "481e5cab44c32b": {
   "titulo": "ESICM Lives Forum",
@@ -123,7 +123,7 @@
   "via": "feed",
   "id": "481e5cab44c32b",
   "descubierto": "2026-09-21",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "c1db2609e049e6": {
   "titulo": "Las IV Jornadas Sempal para Residentes ‘Medicina Paliativa, un enfoque imprescindible’ continúan el en Dénia",
@@ -165,7 +165,7 @@
   "via": "html",
   "id": "78b1da9a6e5102",
   "descubierto": "2026-09-28",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "9cbb9883390004": {
   "titulo": "Programa del VIII Congreso Aragonés SADARTD",
@@ -179,7 +179,7 @@
   "via": "ficha",
   "id": "9cbb9883390004",
   "descubierto": "2026-09-28",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "37ad718314615c": {
   "titulo": "Curso SVA Semipresencial del PNRCP-SEMICYUC",
@@ -207,7 +207,7 @@
   "via": "html",
   "id": "888f21e87583e1",
   "descubierto": "2026-10-05",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "4dc46c1544c3e7": {
   "titulo": "Principios Teóricos de Ecografía Clínica en Urgencias",
@@ -305,7 +305,7 @@
   "via": "html",
   "id": "6303259cd7815c",
   "descubierto": "2026-10-19",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "6693297ca58441": {
   "titulo": "Automatrícula",
@@ -319,7 +319,7 @@
   "via": "html",
   "id": "6693297ca58441",
   "descubierto": "2026-10-19",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "73c900fe79a469": {
   "titulo": "¡Reserva la fecha!",
@@ -333,7 +333,7 @@
   "via": "html",
   "id": "73c900fe79a469",
   "descubierto": "2026-10-19",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "3ae9bd4690903c": {
   "titulo": "XXIV Congreso en Vigo",
@@ -347,7 +347,7 @@
   "via": "html",
   "id": "3ae9bd4690903c",
   "descubierto": "2026-10-19",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "3caf04d4c84cec": {
   "titulo": "17º Congreso Nacional Cirugía Mayor Ambulatoria",
@@ -361,7 +361,7 @@
   "via": "html",
   "id": "3caf04d4c84cec",
   "descubierto": "2026-10-19",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "bcdce8d25ba7bc": {
   "titulo": "XVI Congreso de la Sociedad del Dolor Palacio de Congresos Zaragoza",
@@ -375,7 +375,7 @@
   "via": "html",
   "id": "bcdce8d25ba7bc",
   "descubierto": "2026-10-19",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "78bd79d76d6166": {
   "titulo": "SOVAMICYUC con el “Día Internacional de la Reanimación Cardiopulmonar”",
@@ -389,7 +389,7 @@
   "via": "feed",
   "id": "78bd79d76d6166",
   "descubierto": "2026-10-19",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "09b0749fb4cd8a": {
   "titulo": "Las IV Jornadas Sempal para Residentes arrancarán en Bilbao",
@@ -431,7 +431,7 @@
   "via": "html",
   "id": "6e400d523fa737",
   "descubierto": "2026-10-19",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "b0ec17c31c129b": {
   "titulo": "Cuidados Paliativos (Online) (IV Edición) a distancia 60 ECTS Preinscripción abierta",
@@ -473,7 +473,7 @@
   "via": "feed",
   "id": "1f5414d3400374",
   "descubierto": "2026-10-26",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "00cbddd4b76d04": {
   "titulo": "XV Congreso de la Sociedad Murciana de Medicina Intensiva y Unidades Coronarias (Somiuc)",
@@ -529,7 +529,7 @@
   "via": "html",
   "id": "2e9aac607c9cbd",
   "descubierto": "2026-11-02",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "f4f23500effb69": {
   "titulo": "XVII curso de estimulacion cardiaca",
@@ -545,20 +545,6 @@
   "descubierto": "2026-11-02",
   "ultima_vez": "2026-11-02"
  },
- "eaf5c5b768493d": {
-  "titulo": "Curso de Soporte Vital Básico (SVB) y DEA",
-  "fecha_texto": "16 de diciembre",
-  "inicio": "2026-12-16",
-  "fin": "2026-12-16",
-  "lugar": "Málaga",
-  "entidad": "Colegio de Médicos de Málaga",
-  "url": "https://commalaga.com/formacion-commalaga/curso-de-soporte-vital-basico-svb-y-dea-16-de-diciembre/",
-  "ambito": "mixto",
-  "via": "html",
-  "id": "eaf5c5b768493d",
-  "descubierto": "2026-11-02",
-  "ultima_vez": "2026-11-23"
- },
  "69381f2d46dbc2": {
   "titulo": "Las IV Jornadas Sempal para Residentes arrancarán en Bilbao",
   "fecha_texto": "8 de mayo.",
@@ -571,7 +557,7 @@
   "via": "feed",
   "id": "69381f2d46dbc2",
   "descubierto": "2026-11-02",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "ec4e6722b467fe": {
   "titulo": "La UGR forma a futuros médicos en Soporte Vital Avanzado mediante simulación clínica de alta fidelidad",
@@ -641,7 +627,7 @@
   "via": "ficha",
   "id": "faddfcefb2e6fd",
   "descubierto": "2026-11-16",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "d3614945c81ae8": {
   "titulo": "XIX Jornada Anual de Seguridad del Paciente Crítico, Proyectos Zero: pasado, presente y futuro",
@@ -669,7 +655,7 @@
   "via": "feed",
   "id": "a5b5d6a25f1358",
   "descubierto": "2026-11-23",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "a0d4825bba0b63": {
   "titulo": "La soledad del enfermo centra una nueva sesión del Aula Moscati en el Colegio de Médicos de Sevilla",
@@ -711,7 +697,7 @@
   "via": "html",
   "id": "09011e9f122538",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "d1a624f6cbd773": {
   "titulo": "Curso de Soporte Vital Inmediato",
@@ -725,7 +711,7 @@
   "via": "html",
   "id": "d1a624f6cbd773",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "177a60796764e6": {
   "titulo": "XI Curso Hands On de Ecografía Básica",
@@ -755,20 +741,6 @@
   "descubierto": "2026-11-30",
   "ultima_vez": "2026-12-07"
  },
- "a278a996ead508": {
-  "titulo": "Curso del Colegio: Ecografía de Urgencias",
-  "fecha_texto": "14 dic.",
-  "inicio": "2026-12-14",
-  "fin": "2026-12-14",
-  "lugar": "Las Palmas",
-  "entidad": "Colegio de Médicos de Las Palmas",
-  "url": "https://www.medicoslaspalmas.es/index.php/agenda/month.calendar/2026/12/14/-",
-  "ambito": "mixto",
-  "via": "html",
-  "id": "a278a996ead508",
-  "descubierto": "2026-11-30",
-  "ultima_vez": "2026-11-30"
- },
  "29435522d42ea9": {
   "titulo": "Curso SVA Semipresencial del PNRCP-SEMICYUC",
   "fecha_texto": "1 y 2 de febrero de 2027",
@@ -795,7 +767,7 @@
   "via": "html",
   "id": "e3e09be0903bff",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "04ecd46578c839": {
   "titulo": "Curso de Soporte Vital Avanzado Recertificación",
@@ -809,7 +781,7 @@
   "via": "html",
   "id": "04ecd46578c839",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "a7b57b83214b96": {
   "titulo": "La SEMICYUC en el Congreso de la ESICM #LIVES2026",
@@ -853,20 +825,6 @@
   "descubierto": "2026-11-30",
   "ultima_vez": "2026-12-07"
  },
- "57072484ec3706": {
-  "titulo": "Curso de Soporte Vital Básico (SVB) y DEA — plazas agotadas",
-  "fecha_texto": "16 de diciembre",
-  "inicio": "2026-12-16",
-  "fin": "2026-12-16",
-  "lugar": "",
-  "entidad": "Colegio de Médicos de Málaga",
-  "url": "https://commalaga.com/formacion-commalaga/curso-de-soporte-vital-basico-svb-y-dea-16-de-diciembre/",
-  "ambito": "mixto",
-  "via": "html",
-  "id": "57072484ec3706",
-  "descubierto": "2026-11-30",
-  "ultima_vez": "2026-12-15"
- },
  "1e94249c647b50": {
   "titulo": "XII Curso Hands On de Ecografía Básica en Medicina Intensiva",
   "fecha_texto": "18 febrero 2027",
@@ -909,20 +867,6 @@
   "descubierto": "2026-11-30",
   "ultima_vez": "2026-12-07"
  },
- "154dcfb1b56375": {
-  "titulo": "Tres nuevos cursos de ecografía clínica en diciembre en Aranda de Duero",
-  "fecha_texto": "14, 15 y 16 de diciembre",
-  "inicio": "2026-12-14",
-  "fin": "2026-12-16",
-  "lugar": "Burgos",
-  "entidad": "Colegio de Médicos de Burgos",
-  "url": "https://www.combu.es/noticias/combu/actualidad/tres-nuevos-cursos-de-ecografia-clinica-en-diciembre-en-aranda-de-duero/",
-  "ambito": "mixto",
-  "via": "feed",
-  "id": "154dcfb1b56375",
-  "descubierto": "2026-11-30",
-  "ultima_vez": "2026-12-07"
- },
  "da8442f861a91b": {
   "titulo": "SEDAR impulsa la formación escolar en reanimación cardiopulmonar a escala nacional",
   "fecha_texto": "27 de noviembre",
@@ -949,7 +893,7 @@
   "via": "html",
   "id": "a23e5d082ba350",
   "descubierto": "2026-11-30",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "fc4571f7415dd9": {
   "titulo": "XIX Jornada Anual de Seguridad del Paciente Crítico, Proyectos Zero: pasado, presente y futuro",
@@ -993,20 +937,6 @@
   "descubierto": "2026-11-30",
   "ultima_vez": "2026-12-07"
  },
- "57280d19718765": {
-  "titulo": "Webinar Acep/semes/flame",
-  "fecha_texto": "14 de diciembre 2026",
-  "inicio": "2026-12-14",
-  "fin": "2026-12-14",
-  "lugar": "Online",
-  "entidad": "SEMES",
-  "url": "https://www.semes.org/evento/webinar-acep-semes-flame-11/",
-  "ambito": "criticos",
-  "via": "ficha",
-  "id": "57280d19718765",
-  "descubierto": "2026-12-07",
-  "ultima_vez": "2026-12-07"
- },
  "7d91274d3ffebf": {
   "titulo": "37º Congreso Nacional de SEMES",
   "fecha_texto": "del 2 al 4 de junio de 2027",
@@ -1019,7 +949,7 @@
   "via": "ficha",
   "id": "7d91274d3ffebf",
   "descubierto": "2026-12-07",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "be21a2a9356b04": {
   "titulo": "XIX Jornada Anual de Seguridad del Paciente Crítico",
@@ -1061,7 +991,7 @@
   "via": "ficha",
   "id": "98e853b4deaca3",
   "descubierto": "2026-12-07",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "b10a8b54d5c97e": {
   "titulo": "Ceafa y SECPAL dedicarán la última sesión del año sobre cuidados paliativos en demencias a los aspectos éticos y…",
@@ -1075,7 +1005,7 @@
   "via": "feed",
   "id": "b10a8b54d5c97e",
   "descubierto": "2026-12-07",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "50202252be7896": {
   "titulo": "Liderazgo enfermero",
@@ -1089,7 +1019,7 @@
   "via": "html",
   "id": "50202252be7896",
   "descubierto": "2026-12-15",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "3f15b4a5908d55": {
   "titulo": "Jornada Anual del Registro ENVIN-UCI 2027",
@@ -1103,35 +1033,7 @@
   "via": "feed",
   "id": "3f15b4a5908d55",
   "descubierto": "2026-12-15",
-  "ultima_vez": "2026-12-15"
- },
- "9342a6c34f0274": {
-  "titulo": "Curso del Colegio: Ecografía de Urgencias",
-  "fecha_texto": "15 dic.",
-  "inicio": "2026-12-15",
-  "fin": "2026-12-15",
-  "lugar": "Las Palmas",
-  "entidad": "Colegio de Médicos de Las Palmas",
-  "url": "https://www.medicoslaspalmas.es/index.php/agenda/month.calendar/2026/12/15/-",
-  "ambito": "mixto",
-  "via": "html",
-  "id": "9342a6c34f0274",
-  "descubierto": "2026-12-15",
-  "ultima_vez": "2026-12-15"
- },
- "cf65f9569ee87f": {
-  "titulo": "Programa VII Curso Eco Pulmonar Seneo 2026v0.pdf",
-  "fecha_texto": "14 y 15 de mayo",
-  "inicio": "2027-05-14",
-  "fin": "2027-05-15",
-  "lugar": "",
-  "entidad": "SENeo — Neonatología (intensivos neonatales)",
-  "url": "https://seneo.es/images/site/CURSOS/2026/PROGRAMA_VII_CURSO_ECO_PULMONAR_SENEO_2026v0.pdf",
-  "ambito": "criticos",
-  "via": "html",
-  "id": "cf65f9569ee87f",
-  "descubierto": "2026-12-15",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "0919d5dde818d6": {
   "titulo": "II Jornada SECPAL de Trabajo Social Sanitario | Reserva",
@@ -1145,7 +1047,7 @@
   "via": "feed",
   "id": "0919d5dde818d6",
   "descubierto": "2026-12-15",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "e3f0a99605ae84": {
   "titulo": "Tres nuevos cursos de ecografía clínica en diciembre en Aranda de Duero",
@@ -1173,7 +1075,7 @@
   "via": "feed",
   "id": "e56f9fb8c66a9e",
   "descubierto": "2026-12-15",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
  },
  "a02d8c8dd3d816": {
   "titulo": "El COMA forma en reanimación cardiopulmonar a 20 personas en el Body Life Center de Elche",
@@ -1201,6 +1103,146 @@
   "via": "feed",
   "id": "fa3e5e1bcd2f81",
   "descubierto": "2026-12-15",
-  "ultima_vez": "2026-12-15"
+  "ultima_vez": "2026-12-21"
+ },
+ "e5345b2151e11d": {
+  "titulo": "Curso Vía Aérea",
+  "fecha_texto": "20 ene",
+  "inicio": "2027-01-20",
+  "fin": "2027-01-20",
+  "lugar": "Lugo",
+  "entidad": "Colegio de Médicos de Lugo",
+  "url": "https://comlugo.org/cursos-actividades/curso-via-aerea/",
+  "ambito": "mixto",
+  "via": "html",
+  "id": "e5345b2151e11d",
+  "descubierto": "2026-12-21",
+  "ultima_vez": "2026-12-21"
+ },
+ "a6e81339ab6a60": {
+  "titulo": "Curso de Soporte Vital Básico (SVB) y DEA",
+  "fecha_texto": "19 de enero",
+  "inicio": "2027-01-19",
+  "fin": "2027-01-19",
+  "lugar": "Málaga",
+  "entidad": "Colegio de Médicos de Málaga",
+  "url": "https://commalaga.com/formacion-commalaga/curso-de-soporte-vital-basico-svb-y-dea-19-de-enero/",
+  "ambito": "mixto",
+  "via": "html",
+  "id": "a6e81339ab6a60",
+  "descubierto": "2026-12-21",
+  "ultima_vez": "2026-12-21"
+ },
+ "cf65f9569ee87f": {
+  "titulo": "Programa VII Curso Eco Pulmonar Seneo 2026v0.pdf",
+  "fecha_texto": "14 y 15 de mayo",
+  "inicio": "2027-05-14",
+  "fin": "2027-05-15",
+  "lugar": "",
+  "entidad": "SENeo — Neonatología (intensivos neonatales)",
+  "url": "https://seneo.es/images/site/CURSOS/2026/PROGRAMA_VII_CURSO_ECO_PULMONAR_SENEO_2026v0.pdf",
+  "ambito": "criticos",
+  "via": "html",
+  "id": "cf65f9569ee87f",
+  "descubierto": "2026-12-21",
+  "ultima_vez": "2026-12-21"
+ },
+ "6cc3a01f8a7095": {
+  "titulo": "Curso de ecografía músculo-esquelética en el Icomgu",
+  "fecha_texto": "24 de abril de 2027",
+  "inicio": "2027-04-24",
+  "fin": "2027-04-24",
+  "lugar": "Guadalajara",
+  "entidad": "Colegio de Médicos de Guadalajara",
+  "url": "https://www.comguada.es/curso-de-ecografia-musculo-esqueletica-en-el-icomgu/",
+  "ambito": "mixto",
+  "via": "ficha",
+  "id": "6cc3a01f8a7095",
+  "descubierto": "2026-12-21",
+  "ultima_vez": "2026-12-21"
+ },
+ "9c1cdb89f5cf1d": {
+  "titulo": "Ampliado el plazo de envío de comunicaciones para SEUP 2027",
+  "fecha_texto": "del 8 al 10 de abril de 2027",
+  "inicio": "2027-04-08",
+  "fin": "2027-04-10",
+  "lugar": "Terrassa",
+  "entidad": "SEUP — Urgencias de Pediatría",
+  "url": "https://seup.org/ampliado-el-plazo-de-envio-de-comunicaciones-para-seup-2027/",
+  "ambito": "criticos",
+  "via": "feed",
+  "id": "9c1cdb89f5cf1d",
+  "descubierto": "2026-12-21",
+  "ultima_vez": "2026-12-21"
+ },
+ "22d808ec02b6da": {
+  "titulo": "Arranca con éxito en Aranda de Duero el ciclo de cursos de ecografía clínica",
+  "fecha_texto": "15 dic",
+  "inicio": "2027-12-15",
+  "fin": "2027-12-15",
+  "lugar": "Burgos",
+  "entidad": "Colegio de Médicos de Burgos",
+  "url": "https://www.combu.es/noticias/combu/actualidad/arranca-con-exito-en-aranda-de-duero-el-ciclo-de-cursos-de-ecografia-clinica/",
+  "ambito": "mixto",
+  "via": "feed",
+  "id": "22d808ec02b6da",
+  "descubierto": "2026-12-21",
+  "ultima_vez": "2026-12-21"
+ },
+ "4951c68169f234": {
+  "titulo": "El nuevo Curso de Soporte Vital Básico y DEA dirigido a médicos y otros profesionales",
+  "fecha_texto": "20 de enero",
+  "inicio": "2027-01-20",
+  "fin": "2027-01-20",
+  "lugar": "Sevilla",
+  "entidad": "Colegio de Médicos de Sevilla",
+  "url": "https://comsevilla.es/el-20-de-enero-nuevo-curso-de-soporte-vital-basico-y-dea-dirigido-a-medicos-y-otros-profesionales/",
+  "ambito": "mixto",
+  "via": "feed",
+  "id": "4951c68169f234",
+  "descubierto": "2026-12-21",
+  "ultima_vez": "2026-12-21"
+ },
+ "332fbbc675e648": {
+  "titulo": "Webinar presentación IV Edición Premios Juan Antonio Micó. Ciencia, pasión y capital humano",
+  "fecha_texto": "17 de diciembre",
+  "inicio": "2027-12-17",
+  "fin": "2027-12-17",
+  "lugar": "Online",
+  "entidad": "SED — Sociedad Española del Dolor",
+  "url": "https://sedolor.es/webinar-presentacion-iv-edicion-premios-juan-antonio-mico/",
+  "ambito": "dolor",
+  "via": "feed",
+  "id": "332fbbc675e648",
+  "descubierto": "2026-12-21",
+  "ultima_vez": "2026-12-21"
+ },
+ "2068e701ce1c71": {
+  "titulo": "El Congreso vota el 'plus' para médicos jubilados y nuevos permisos por eutanasia o cuidados paliativos en 2027",
+  "fecha_texto": "22 de diciembre",
+  "inicio": "2027-12-22",
+  "fin": "2027-12-22",
+  "lugar": "",
+  "entidad": "Redacción Médica",
+  "url": "https://www.redaccionmedica.com/politica/20261221/el-congreso-vota-el-plus-para-medicos-jubilados-nuevos-permisos-por-eutanasia-cuidados-paliativos-en/368939_0.html",
+  "ambito": "mixto",
+  "via": "feed",
+  "id": "2068e701ce1c71",
+  "descubierto": "2026-12-21",
+  "ultima_vez": "2026-12-21"
+ },
+ "5345f6001e4617": {
+  "titulo": "Webinar: Consenso SEMES-SEEN: Insuficiencia suprarrenal y crisis adrenal: reconocimiento y manejo práctico en Urgencias",
+  "fecha_texto": "27 ene 2027",
+  "inicio": "2027-01-27",
+  "fin": "2027-01-27",
+  "lugar": "Online",
+  "entidad": "SEMES",
+  "url": "https://www.semes.org/evento/webinar-consenso-semes-seen-insuficiencia-suprarrenal-y-crisis-adrenal-reconocimiento-y-manejo-practico-en-urgencias/",
+  "ambito": "criticos",
+  "via": "ficha",
+  "id": "5345f6001e4617",
+  "descubierto": "2026-12-21",
+  "ultima_vez": "2026-12-21"
  }
 }

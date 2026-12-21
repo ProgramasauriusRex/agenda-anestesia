@@ -1,4 +1,4 @@
-fecha: 2026-12-15
+fecha: 2026-12-21
 tabla: AGENDA-ACTUAL.csv
-cursos: 8
+cursos: 6
 imagenes: 3
