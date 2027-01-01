@@ -53,45 +53,43 @@ fuentes:
     filtro: evento
     estado: ok
     feed: none
+    # redirige a: https://campussedar.es
   - nombre: "SEMICYUC"
     url: https://semicyuc.org/
     nivel: 1
     ambito: criticos
     filtro: evento
-    estado: ok
-    feed: https://semicyuc.org/feed/
-    # sugerencia: https://semicyuc.org/events/
+    estado: roto
+    feed: none
   - nombre: "SED — Sociedad Española del Dolor"
     url: https://sedolor.es/
     nivel: 1
     ambito: dolor
     filtro: evento
     estado: ok
-    feed: https://sedolor.es/feed/
-    # sugerencia: https://sedolor.es/evento/23-congreso-de-la-sociedad-espanola-del-dolor/
+    feed: none
   - nombre: "Formación SED"
     url: https://formaciondolor.com/
     nivel: 1
     ambito: dolor
     filtro: evento
-    estado: ok
-    feed: https://formaciondolor.com/feed/
-    # sugerencia: https://formaciondolor.com/#proximas
+    estado: roto
+    feed: none
   - nombre: "Congreso SED"
     url: https://congresosedolor.es/
     nivel: 1
     ambito: dolor
     filtro: evento
-    estado: ok
-    feed: https://congresosedolor.es/feed/
-    # sugerencia: https://congresosedolor.es/congreso-vitoria/
+    estado: roto
+    feed: none
   - nombre: "SEMDOR"
     url: https://www.congresosemdor.es/
     nivel: 1
     ambito: dolor
     filtro: evento
     estado: ok
-    feed: none
+    feed: https://www.congresosemdor.es/feed/
+    # sugerencia: https://www.congresosemdor.es/wp-content/uploads/A4-Formacion-en-Radiofrecuencia-VI-Congreso-SEMDOR.pdf
   - nombre: "ESRA-España"
     url: https://www.esra-spain.org/
     nivel: 1
@@ -106,7 +104,7 @@ fuentes:
     nivel: 1
     ambito: anestesia
     filtro: evento
-    estado: ok
+    estado: roto
     feed: none
     # la sección padre dio 404; el listado vivo está en /congreso/
     nota: "Bloquea el rastreo automatizado (robots.txt). El programa lo detecta y lo salta."
@@ -233,7 +231,7 @@ fuentes:
     nivel: 1
     ambito: anestesia
     filtro: evento
-    estado: pendiente
+    estado: ok
     feed: none
     tabla:
       titulo: "Curso de Soporte Vital Avanzado ERC-SEDAR"
@@ -249,7 +247,7 @@ fuentes:
     nivel: 1
     ambito: anestesia
     filtro: evento
-    estado: pendiente
+    estado: ok
     feed: none
     tabla:
       titulo: "Curso de Soporte Vital Inmediato ERC-SEDAR"
@@ -262,7 +260,7 @@ fuentes:
     nivel: 1
     ambito: anestesia
     filtro: evento
-    estado: pendiente
+    estado: ok
     feed: none
     pagina:
       titulo: "Curso de Instructor Genérico ERC-SEDAR (GIC)"
@@ -272,7 +270,7 @@ fuentes:
     nivel: 1
     ambito: anestesia
     filtro: evento
-    estado: pendiente
+    estado: ok
     feed: none
     tabla:
       titulo: "Curso de Instructor Básico ERC-SEDAR (BIC)"
@@ -386,17 +384,16 @@ fuentes:
     nivel: 2
     ambito: anestesia
     filtro: evento
-    estado: ok
-    feed: https://www.svnrartd.com/feed/
-    # sugerencia: https://www.svnrartd.com/cat/agenda-cursos-y-congresos
+    estado: roto
+    feed: none
   - nombre: "AGARYD (Galicia)"
     url: https://agaryd.com/otros-eventos/
     nivel: 2
     ambito: anestesia
     filtro: evento
     estado: ok
-    feed: https://agaryd.com/feed/
-    # sugerencia: https://agaryd.com/congresos/curso-de-anestesia-pediatrica-chus/
+    feed: none
+    # sugerencia: https://agaryd.com/congresos
     # el dominio .es se abandonó en 2023; el activo es .com
   - nombre: "SADARTD (Aragón)"
     url: https://sadartd.wordpress.com
@@ -412,8 +409,7 @@ fuentes:
     ambito: anestesia
     filtro: evento
     estado: ok
-    feed: http://acmartd.org/feed/
-    # sugerencia: http://acmartd.org/reanudamos-el-curso-tomando-el-pulso-a-la-anestesiologia-en-castilla-la-mancha-2026/
+    feed: none
   - nombre: "SOCARTD (Canarias)"
     url: https://socartd.es
     nivel: 2
@@ -427,8 +423,8 @@ fuentes:
     nivel: 2
     ambito: anestesia
     filtro: evento
-    estado: ok
-    feed: http://soclartd.org/index.php/feed/
+    estado: roto
+    feed: none
     # solo responde por http; su https está mal configurado
 
   # ---------- Medicina Intensiva — nacional ----------
@@ -446,15 +442,16 @@ fuentes:
     ambito: criticos
     filtro: evento
     estado: ok
-    feed: none
+    feed: https://secip.com/feed/
+    # sugerencia: https://secip.com/proximos-cursos/
+    # redirige a: https://secip.com/
   - nombre: "SEMES"
     url: https://www.semes.org/
     nivel: 2
     ambito: criticos
     filtro: evento
     estado: ok
-    feed: https://www.semes.org/feed/
-    # sugerencia: https://www.semes.org/socios/
+    feed: none
   - nombre: "CERCP"
     url: https://cercp.org/
     nivel: 2
@@ -494,7 +491,7 @@ fuentes:
     nivel: 2
     ambito: criticos
     filtro: evento
-    estado: ok
+    estado: roto
     feed: none
     # 12/10: tiempo de espera o 429, no rota; se reintenta
   - nombre: "SOCAMICYUC (Canarias)"
@@ -537,7 +534,7 @@ fuentes:
     nivel: 2
     ambito: criticos
     filtro: evento
-    estado: ok
+    estado: roto
     feed: none
   - nombre: "SOGAMIUC (Galicia)"
     url: https://www.sogamiuc.org
@@ -565,7 +562,7 @@ fuentes:
     filtro: evento
     estado: ok
     feed: https://sovamicyuc.es/feed/
-    # sugerencia: https://sovamicyuc.es/curso-de-puncion-axilar-guiada/
+    # sugerencia: https://sovamicyuc.es/curso-soporte-vital-avanzado
     # el dominio real es .es, no .org
 
   # ---------- Dolor y adyacentes ----------
@@ -574,9 +571,8 @@ fuentes:
     nivel: 2
     ambito: dolor
     filtro: dolor
-    estado: ok
-    feed: https://www.secpal.org/feed/
-    # sugerencia: https://www.secpal.org/formacion-y-congresos/
+    estado: roto
+    feed: none
   - nombre: "SETRI"
     url: https://www.setri.es/
     nivel: 2
@@ -593,6 +589,8 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: none
+    # sugerencia: https://seth.es/formacion/
+    # redirige a: https://seth.es/
   - nombre: "SEMPSPH (Seguridad del paciente)"
     url: https://www.sempsph.com/
     nivel: 2
@@ -618,7 +616,7 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: https://dimecongresos.com/feed/
-    # sugerencia: https://dimecongresos.com/congresos/congreso-investigacion-y-formacion-en-ciencia-sanitaria/
+    # sugerencia: https://dimecongresos.com/formacion/
   - nombre: "Hospitecnia — Agenda"
     url: https://hospitecnia.com/agenda/
     nivel: 2
@@ -682,8 +680,8 @@ fuentes:
     ambito: mixto
     filtro: estricto
     estado: ok
-    feed: none
-    # sugerencia: https://www.iavante.es/buscador-cursos/
+    feed: https://www.iavante.es/feed/
+    # sugerencia: https://www.iavante.es/formacion-a-medida/
   - nombre: "ACIS — Axencia de Coñecemento en Saúde (Galicia)"
     url: https://acis.sergas.es/
     nivel: 2
@@ -779,8 +777,6 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: none
-    # sugerencia: https://saludextremadura.ses.es:443/web/informacion-legal
-    # redirige a: https://saludextremadura.ses.es:443/web/
   - nombre: "Rioja Salud"
     url: https://www.riojasalud.es/
     nivel: 2
@@ -832,9 +828,8 @@ fuentes:
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
-    feed: https://www.uca.es/feed/
-    # sugerencia: https://www.uca.es/evento/escuela-de-formacion-teatral-modulo-1-contacto-con-tacto/
+    estado: roto
+    feed: none
   - nombre: "U. de Málaga"
     url: https://www.uma.es/
     nivel: 3
@@ -842,15 +837,14 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: https://www.uma.es/feed/
-    # sugerencia: https://www.uma.es/micrositios/sala-de-prensa/noticias/la-uma-celebro-el-dia-mundial-del-diccionario-con-las-vi-jornadas-malacitanas-sobre-lexicografia-historica/
+    # sugerencia: https://www.uma.es/masteres-oficiales/
   - nombre: "U. de Almería"
     url: https://www.ual.es/
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
-    # sugerencia: https://www.ual.es/cursosdeverano
   - nombre: "U. de Jaén"
     url: https://www.ujaen.es/
     nivel: 3
@@ -864,9 +858,8 @@ fuentes:
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
-    feed: https://www.uhu.es/rss.xml
-    # sugerencia: https://www.uhu.es/oferta-academica/masteres-oficiales
+    estado: roto
+    feed: none
   - nombre: "U. de Zaragoza"
     url: https://www.unizar.es/
     nivel: 3
@@ -880,9 +873,10 @@ fuentes:
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: pendiente
-    # 19/10: tiempo de lectura agotado; respondía antes, se reintenta
+    estado: ok
     feed: none
+    # sugerencia: https://www.uniovi.es/estudia/masteres/informacion
+    # 19/10: tiempo de lectura agotado; respondía antes, se reintenta
   - nombre: "U. de les Illes Balears"
     url: https://www.uib.es/
     nivel: 3
@@ -907,15 +901,14 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: https://www.ull.es/feed/
-    # sugerencia: https://www.ull.es/portal/noticias/2026/latidos-vida-saludable/
+    # sugerencia: https://www.ull.es/portal/noticias/2026/12/28/la-ull-destina-55-000-euros-a-impulsar-la-formacion-internacional-de-su-personal-tecnico-de-gestion-y-administracion/
   - nombre: "U. de Cantabria"
     url: https://web.unican.es/
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
-    feed: https://web.unican.es/_vti_bin/spsdisco.aspx
-    # sugerencia: https://web.unican.es/cursosdeverano/propuestas-de-cursos
+    estado: roto
+    feed: none
   - nombre: "U. de Castilla-La Mancha"
     url: https://www.uclm.es/
     nivel: 3
@@ -980,7 +973,7 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: none
-    # sugerencia: https://www.upf.edu/agenda
+    # sugerencia: https://www.upf.edu/web/formacio-transversal
   - nombre: "U. de Girona"
     url: https://www.udg.edu/
     nivel: 3
@@ -1015,7 +1008,7 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: none
-    # sugerencia: https://www.uv.es/uvweb/universitat/ca/agenda-uv/ajudes-cursos-proves-llengues-1285851282125/Esdeveniment.html?id=1286468430875
+    # sugerencia: https://www.uv.es/uvweb/universitat/ca/agenda-uv/cursos-idiomes-uv-matricula-2026-2027-1285851282125/Esdeveniment.html?id=1286501444219
   - nombre: "U. Miguel Hernández de Elche"
     url: https://www.umh.es/
     nivel: 3
@@ -1093,9 +1086,8 @@ fuentes:
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: bloqueada
     feed: none
-    # sugerencia: https://www.um.es/web/centrodeformacion/
   - nombre: "U. Pública de Navarra"
     url: https://www.unavarra.es/
     nivel: 3
@@ -1112,7 +1104,7 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: none
-    # sugerencia: https://www.ehu.eus/es/web/ikasi/
+    # sugerencia: https://www.ehu.eus/masterrak-eta-graduondokoak
     # redirige a: https://www.ehu.eus/es/
 
   # ---------- Universidades privadas ----------
@@ -1131,7 +1123,7 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: none
-    # sugerencia: https://www.uspceu.com/oferta/cursos
+    # sugerencia: https://www.uspceu.com/oferta/formacion-permanente
   - nombre: "U. CEU Cardenal Herrera"
     url: https://www.uchceu.es/
     nivel: 3
@@ -1171,7 +1163,7 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: https://www.ufv.es/feed/
-    # sugerencia: https://www.ufv.es/la-escuela-de-postgrado-y-educacion-ejecutiva-da-la-bienvenida-a-sus-nuevos-alumnos-con-una-llamada-a-liderar-la-transformacion/
+    # sugerencia: https://www.ufv.es/estudiar-en-ufv/otras-formaciones/
   - nombre: "U. Alfonso X el Sabio"
     url: https://www.uax.com/
     nivel: 3
@@ -1194,7 +1186,8 @@ fuentes:
     ambito: mixto
     filtro: estricto
     estado: ok
-    feed: none
+    feed: https://www.ucjc.edu/feed/
+    # sugerencia: https://www.ucjc.edu/curso-formacion-permanente/
   - nombre: "U. Internacional de Catalunya"
     url: https://www.uic.es/
     nivel: 3
@@ -1218,9 +1211,8 @@ fuentes:
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
-    feed: https://www.uvic.cat/rss.xml
-    # sugerencia: https://www.uvic.cat/agenda
+    estado: roto
+    feed: none
   - nombre: "U. Católica de Valencia"
     url: https://www.ucv.es/
     nivel: 3
@@ -1243,7 +1235,7 @@ fuentes:
     ambito: mixto
     filtro: estricto
     estado: ok
-    feed: https://www.uloyola.es/blog/rss
+    feed: https://www.uloyola.es/blog?format=feed&type=rss
     # sugerencia: https://www.uloyola.es/servicios/servicio-de-orientacion-e-informacion
   - nombre: "U. de Deusto"
     url: https://www.deusto.es/
@@ -1259,7 +1251,7 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: https://www.usj.es/rss.xml
-    # sugerencia: https://www.usj.es/noticias-agenda/jornada-formar-transformar-reune-comunidad-educativa-celebrar-25-anos-centro-formacion-casco-viejo
+    # sugerencia: https://www.usj.es/noticias-agenda
   - nombre: "U. Fernando Pessoa Canarias"
     url: https://www.ufpcanarias.es/
     nivel: 3
@@ -1267,6 +1259,8 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: none
+    # sugerencia: https://ufpcanarias.com/nuevas-jornadas-de-formacion-fecyt-7/
+    # redirige a: https://ufpcanarias.com/
 
   # ---------- Grupos hospitalarios privados ----------
   - nombre: "Quirónsalud"
@@ -1274,9 +1268,8 @@ fuentes:
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
-    # sugerencia: https://www.quironsalud.com/es/comunicacion/eventos
   - nombre: "HM Hospitales"
     url: https://www.hmhospitales.com/
     nivel: 3
@@ -1317,17 +1310,15 @@ fuentes:
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
   - nombre: "Hospitales Ruber"
     url: https://www.ruber.es/
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
-    # sugerencia: https://www.quironsalud.com/ruber/es/informacion-contacto
-    # redirige a: https://www.quironsalud.com/ruber
   - nombre: "Sanitas"
     url: https://www.sanitas.es/
     nivel: 3
@@ -1349,8 +1340,9 @@ fuentes:
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: roto
+    estado: ok
     feed: none
+    # sugerencia: https://www.cgcom.es/conocenos/cgcom/informacion-coorporativa
   - nombre: "Colegio de Médicos de Álava"
     url: https://icoma.eus/formacion/jornadas-y-congresos/
     nivel: 2
@@ -1377,9 +1369,8 @@ fuentes:
     nivel: 2
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
-    # sugerencia: https://www.comalmeria.es/%20cursos/2026/viii-jornadas-provinciales-de-bioetica-de-almeria
   - nombre: "Colegio de Médicos de Asturias"
     url: https://www.comast.es/cursos
     nivel: 2
@@ -1409,9 +1400,8 @@ fuentes:
     nivel: 2
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
-    # redirige a: https://www.comb.cat/ca/home
   - nombre: "Colegio de Médicos de Bizkaia"
     url: https://www.cmb.eus/
     nivel: 2
@@ -1428,15 +1418,14 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: https://www.combu.es/feed/
-    # sugerencia: https://www.combu.es/eventos/cursos/x-congreso-nacional-de-la-sociedad-espanola-de-formacion-sanitaria-especializada-sefse-areda/
+    # sugerencia: https://www.combu.es/ciudadanos/charlas-divulgativas/
   - nombre: "Colegio de Médicos de Cáceres"
     url: https://comeca.org/cursos-actividades/
     nivel: 2
     ambito: mixto
     filtro: estricto
-    estado: ok
-    feed: https://comeca.org/feed/
-    # sugerencia: https://comeca.org/formacion-fumeca/jornadas-divulgacion-cientifica/
+    estado: roto
+    feed: none
     # 12/10: tiempo de espera o 429, no rota; se reintenta
   - nombre: "Colegio de Médicos de Cádiz"
     url: https://comcadiz.es/
@@ -1474,9 +1463,8 @@ fuentes:
     nivel: 2
     ambito: mixto
     filtro: estricto
-    estado: ok
-    feed: https://comciudadreal.es/feed/
-    # sugerencia: https://comciudadreal.es/formacion-2/
+    estado: roto
+    feed: none
   - nombre: "Colegio de Médicos de Córdoba"
     url: https://www.comcordoba.com/
     nivel: 2
@@ -1490,8 +1478,8 @@ fuentes:
     nivel: 2
     ambito: mixto
     filtro: estricto
-    estado: ok
-    feed: https://comc-es.org/feed/
+    estado: roto
+    feed: none
     # 12/10: tiempo de espera o 429, no rota; se reintenta
   - nombre: "Colegio de Médicos de Cuenca"
     url: https://comcuenca.org/el-colegio/vocalias/formacion-y-o-posgrado/
@@ -1531,25 +1519,22 @@ fuentes:
     nivel: 2
     ambito: mixto
     filtro: estricto
-    estado: ok
-    feed: https://www.comguada.es/feed/
-    # sugerencia: http://www.comguada.es/formacion/
+    estado: roto
+    feed: none
   - nombre: "Colegio de Médicos de Huelva"
     url: https://comhuelva.com/formacion/
     nivel: 2
     ambito: mixto
     filtro: estricto
     estado: ok
-    feed: https://comhuelva.com/feed/
-    # sugerencia: https://comhuelva.com/noticias-de-actualidad/
+    feed: none
   - nombre: "Colegio de Médicos de Huesca"
     url: https://colegiomedicoshuesca.es/
     nivel: 2
     ambito: mixto
     filtro: estricto
     estado: ok
-    feed: https://colegiomedicoshuesca.es/feed/
-    # sugerencia: https://colegiomedicoshuesca.es/formacion/
+    feed: none
   - nombre: "Colegio de Médicos de Illes Balears"
     url: https://www.comib.com/formacion/
     nivel: 2
@@ -1563,9 +1548,8 @@ fuentes:
     nivel: 2
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
-    # sugerencia: https://www.colmedjaen.es/noticias/la-aeem-celebra-el-iii-curso-de-formacion-continuada-con-un-enfoque-integral-sobre-menopausia-y-salud-femenina
   - nombre: "Colegio de Médicos de La Rioja"
     url: https://medicosrioja.com/cursos/
     nivel: 2
@@ -1618,10 +1602,8 @@ fuentes:
     nivel: 2
     ambito: mixto
     filtro: estricto
-    estado: ok
-    feed: https://commalaga.com/feed/
-    # sugerencia: https://commalaga.com/formacion-commalaga/enfermedades-sistemicas-con-manifestaciones-cutaneas-y-ets-iv-curso-de-dermatologia-para-ap-1-al-30-de-noviembre/
-    # redirige a: https://commalaga.com/
+    estado: roto
+    feed: none
   - nombre: "Colegio de Médicos de Melilla"
     url: https://commelilla.es/cursos-de-formacion/
     nivel: 2
@@ -1661,15 +1643,13 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: none
-    # sugerencia: https://www.compalencia.org/Programa-Encuentros-de-formacion-en-Medicina-de-Familia-Palencia.pdf
-    # redirige a: https://www.compalencia.org/compalencia
   - nombre: "Colegio de Médicos de Pontevedra"
     url: https://www.cmpont.es/colegio/congresos
     nivel: 2
     ambito: mixto
     filtro: estricto
-    estado: ok
-    feed: https://www.cmpont.es/colegio/congresos?format=feed&type=rss
+    estado: roto
+    feed: none
   - nombre: "Colegio de Médicos de Salamanca"
     url: https://comsalamanca.es/formacion
     nivel: 2
@@ -1677,7 +1657,7 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: none
-    # sugerencia: https://comsalamanca.es/formacion/151273-jornadas-de-formacion-en-cooperacion-sanitaria
+    # sugerencia: https://comsalamanca.es/formacion?temaFormacion=2
   - nombre: "Colegio de Médicos de Santa Cruz de Tenerife"
     url: https://medicostenerife.es/calendario-de-eventos-y-cursos/
     nivel: 2
@@ -1691,7 +1671,7 @@ fuentes:
     nivel: 2
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
     # 12/10: tiempo de espera o 429, no rota; se reintenta
   - nombre: "Colegio de Médicos de Sevilla"
@@ -1701,16 +1681,15 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: https://comsevilla.es/feed/
-    # sugerencia: https://comsevilla.es/el-colegio-de-medicos-de-sevilla-reafirma-su-compromiso-con-la-formacion-en-reanimacion-cardiopulmonar/
+    # sugerencia: https://comsevilla.es/la-escuela-de-rcp-del-ricoms-arranca-2027-con-nuevos-cursos-de-soporte-vital-basico-y-avanzado/
     # redirige a: https://comsevilla.es/
   - nombre: "Colegio de Médicos de Soria"
     url: https://www.comsor.es/agendaformacion.html
     nivel: 2
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
-    # sugerencia: https://www.comsor.es/congresos.html
     # 12/10: tiempo de espera o 429, no rota; se reintenta
   - nombre: "Colegio de Médicos de Tarragona"
     url: https://comt.cat/comt-formacio/
@@ -1727,32 +1706,29 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: https://comteruel.com/index.php?format=feed&type=rss
-    # sugerencia: https://comteruel.com/index.php/colegiados/noticias/exito-de-la-i-edicion-del-curso-de-formacion-en-manejo-de-heridas-en-urgencias-para-medicos-mir-3
+    # sugerencia: https://comteruel.com/index.php/formacion/cursos-del-colegio/cursos-on-line
     # redirige a: https://comteruel.com/
   - nombre: "Colegio de Médicos de Toledo"
     url: https://www.comtoledo.org/actividades/
     nivel: 2
     ambito: mixto
     filtro: estricto
-    estado: ok
-    feed: https://www.comtoledo.org/feed/
-    # sugerencia: https://www.comtoledo.org/formacion-y-o-posgrado/
+    estado: roto
+    feed: none
   - nombre: "Colegio de Médicos de Valencia"
     url: https://www.comv.es/
     nivel: 2
     ambito: mixto
     filtro: estricto
     estado: ok
-    feed: https://www.comv.es/feed/
-    # sugerencia: https://www.comv.es/actualidad/el-icomv-colabora-en-la-17a-edicion-del-master-de-formacion-permanente-en-medicina-estetica-de-la-universitat-de-valencia/
+    feed: none
   - nombre: "Colegio de Médicos de Valladolid"
     url: https://medicosva.es/
     nivel: 2
     ambito: mixto
     filtro: estricto
     estado: ok
-    feed: https://medicosva.es/feed/
-    # sugerencia: https://medicosva.es/formacion/cursos-jornadas/
+    feed: none
   - nombre: "Colegio de Médicos de Zamora"
     url: https://www.colmeza.com/index.php/servicios/formacion/cursos
     nivel: 2
@@ -1778,9 +1754,8 @@ fuentes:
     nivel: 2
     ambito: dolor
     filtro: evento
-    estado: ok
-    feed: https://asociacionandaluzadeldolor.es/feed/
-    # sugerencia: https://asociacionandaluzadeldolor.es/xix-jornadas-de-formacion-basica-en-dolor/
+    estado: roto
+    feed: none
   - nombre: "SCD — Societat Catalana de Dolor"
     url: https://www.scdolor.cat/?p=page/html/activitats/ca
     nivel: 2
@@ -1802,8 +1777,9 @@ fuentes:
     nivel: 2
     ambito: dolor
     filtro: evento
-    estado: roto
-    feed: none
+    estado: ok
+    feed: https://smdolor.com/feed/
+    # sugerencia: https://smdolor.com/master-cursos-tratamiento-dolor/
     # 18/10: fallo pasajero (tiempo agotado o 503); se reintenta
     # su robots.txt prohíbe el rastreo; se respeta, queda como referencia
   # Sin web activa, difunden a través de la SED (que ya está en nivel 1):
@@ -1827,9 +1803,8 @@ fuentes:
     nivel: 2
     ambito: dolor
     filtro: dolor
-    estado: ok
-    feed: https://cusirar.org/feed
-    # sugerencia: https://cusirar.org/noticias
+    estado: roto
+    feed: none
   - nombre: "IllesPal (Baleares) — Paliativos"
     url: https://illespal.org/es/inici-espanol/
     nivel: 2
@@ -1866,9 +1841,8 @@ fuentes:
     nivel: 2
     ambito: dolor
     filtro: dolor
-    estado: ok
-    feed: https://www.sogacopal.com/feed/
-    # sugerencia: https://www.sogacopal.com/eventos/#content
+    estado: roto
+    feed: none
   - nombre: "AMCP (Madrid) — Paliativos"
     url: https://www.paliativosmadrid.org/?seccion=formacion&subSeccion=cursosYtalleres
     nivel: 2
@@ -1884,14 +1858,14 @@ fuentes:
     filtro: dolor
     estado: ok
     feed: none
-    # redirige a: https://webmedikal.com/
+    # redirige a: https://malibumara.com/
   - nombre: "SVMP (C. Valenciana) — Paliativos"
     url: https://www.svmpaliativa.org/category/formacion/
     nivel: 2
     ambito: dolor
     filtro: dolor
-    estado: ok
-    feed: https://www.svmpaliativa.org/feed/
+    estado: roto
+    feed: none
   # Sin web propia: SACPAL (Asturias), PACyL (Castilla y León),
   # ASCAMPAL (Castilla-La Mancha, solo X), APALEX (Extremadura, solo Facebook)
   # y SOMUCPAL (Murcia). Difunden por SECPAL, que ya está en nivel 1.
@@ -1932,9 +1906,8 @@ fuentes:
     nivel: 2
     ambito: anestesia
     filtro: evento
-    estado: ok
-    feed: https://grupogerm.es/feed/
-    # sugerencia: https://grupogerm.es/courses/curso-imprica/
+    estado: roto
+    feed: none
   - nombre: "SET — Sociedad Española de Trasplante"
     url: https://www.setrasplante.org/events
     nivel: 2
@@ -1942,7 +1915,6 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: none
-    # sugerencia: https://www.setrasplante.org/events/event/xviii-curso-de-formacion-en-trasplante-renal-de-donante-vivo
   - nombre: "AEP — Perfusionistas (circulación extracorpórea)"
     url: https://www.aep.es/agenda
     nivel: 2
@@ -1979,9 +1951,8 @@ fuentes:
     nivel: 2
     ambito: dolor
     filtro: dolor
-    estado: ok
-    feed: https://www.secpal.org/aecpal/feed/
-    # sugerencia: https://www.secpal.org/secpal-advierte-de-que-el-reto-actual-de-los-cuidados-paliativos-es-garantizar-la-formacion-y-el-reconocimiento-de-sus-mas-de-4-000-profesionales/
+    estado: roto
+    feed: none
   - nombre: "SEEUE — Enfermería de Urgencias y Emergencias"
     url: https://enfermeriadeurgencias.org/
     nivel: 2
@@ -1989,7 +1960,7 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: https://enfermeriadeurgencias.org/feed/
-    # sugerencia: https://enfermeriadeurgencias.org/nuestros-cursos/
+    # sugerencia: https://enfermeriadeurgencias.org/otras-oportunidades-formativas/
 
   # ---------- Universidades con Grado en Medicina que faltaban ----------
   # Auditoría del 07/10 contra el BOE: cuatro grados nuevos, tres de ellos
@@ -1999,8 +1970,9 @@ fuentes:
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: roto
+    estado: ok
     feed: none
+    # sugerencia: https://www.unirioja.es/titulos-propios-de-posgrados/master-de-formacion-permanente-en-grandes-modelos-de-lenguaje/
     # 12/10: tiempo de espera o 429, no rota; se reintenta
   - nombre: "U. Politècnica de Catalunya — UPC School"
     url: https://www.talent.upc.edu/
@@ -2008,8 +1980,8 @@ fuentes:
     ambito: mixto
     filtro: estricto
     estado: ok
-    feed: https://upcschool.upc.edu/esp/agenda/rss/
-    # sugerencia: https://upcschool.upc.edu/blog/nuevo-posgrado-en-liderazgo-y-transformacion-universitaria-impulsado-por-la-catedra-unesco-de-direccion-universitaria/?lang=es
+    feed: https://upcschool.upc.edu/blog/?feed=rss2&lang=es
+    # sugerencia: https://upcschool.upc.edu/esp/agenda/event/5411/open-talent-seguridad-ferroviaria-nuevo-talento-transformacion-sector/
     # redirige a: https://upcschool.upc.edu/esp/
   - nombre: "U. Europea de Canarias"
     url: https://universidadeuropea.com/masters-canarias/
@@ -2190,28 +2162,28 @@ fuentes:
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
   - nombre: "H. R. U. de Málaga — GesForma"
     url: https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/hrum/gesforma/
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
   - nombre: "H. U. Virgen Macarena — GesForma"
     url: https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/huvm/gesforma/
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
   - nombre: "H. U. Reina Sofía (Córdoba) — GesForma"
     url: https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/hurs/gesforma/
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
   - nombre: "H. U. Virgen de las Nieves — GesForma"
     url: https://huvn.granadasalud.es/gesforma/faces/index.xhtml
@@ -2232,14 +2204,14 @@ fuentes:
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
   - nombre: "H. U. de Jerez — GesForma"
     url: https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/agsnc/gesforma/
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
     # 18/10: fallo pasajero (tiempo agotado o 503); se reintenta
   - nombre: "H. U. Puerta del Mar — GesForma"
@@ -2247,49 +2219,49 @@ fuentes:
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
   - nombre: "H. U. de Puerto Real — GesForma"
     url: https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/hupr/gesforma/
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
   - nombre: "H. U. de Jaén — GesForma"
     url: https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/chj/gesforma/
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
   - nombre: "H. U. Torrecárdenas — GesForma"
     url: https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/cht/gesforma/
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
   - nombre: "H. U. Virgen de la Victoria — GesForma"
     url: https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/huvv/gesforma/
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
   - nombre: "H. U. Costa del Sol — GesForma"
     url: https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/ascs/gesforma/
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
   - nombre: "H. U. Juan Ramón Jiménez — GesForma"
     url: https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/ahjrj/gesforma/
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
   - nombre: "ibs.GRANADA — jornadas y cursos"
     url: https://www.ibsgranada.es/formacion/jornadas-y-cursos/
@@ -2304,7 +2276,7 @@ fuentes:
     ambito: mixto
     filtro: estricto
     estado: ok
-    feed: https://ibima.eu/es/feed/
+    feed: none
 
   # ---------- Hospitales universitarios — Cataluña ----------
   # Assistents Actes es la plataforma de inscripción de la Generalitat: recoge
@@ -2317,7 +2289,7 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: none
-    # sugerencia: https://assistentsactes.salut.gencat.cat/agenda/detall/628
+    # sugerencia: https://assistentsactes.salut.gencat.cat/agenda/detall/490
   - nombre: "H. U. Vall d'Hebron — agenda"
     url: https://www.vallhebron.com/actualitat/agenda
     nivel: 3
@@ -2362,7 +2334,7 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: none
-    # redirige a: https://www.hospitaldelmar.cat/?CATEGORY2=26
+    # redirige a: https://www.hospitaldelmar.cat/ca/agenda/?CATEGORY2=26
   - nombre: "Parc Taulí — agenda"
     url: https://www.tauli.cat/en/actualitat/agenda/
     nivel: 3
@@ -2443,7 +2415,7 @@ fuentes:
     filtro: estricto
     estado: ok
     feed: none
-    # sugerencia: https://chguv.san.gva.es/rrhh/informacion-sindical
+    # redirige a: https://chguv.san.gva.es/va/agenda
   - nombre: "H. G. U. de Elche — agenda docente"
     url: https://elche.san.gva.es/ca/web/profesional/agenda-docent
     nivel: 3
@@ -2457,9 +2429,8 @@ fuentes:
     nivel: 3
     ambito: mixto
     filtro: estricto
-    estado: ok
+    estado: roto
     feed: none
-    # redirige a: https://gandia.san.gva.es/va/jornadas-cursos-sesiones
   - nombre: "eformacio — Departament de La Ribera"
     url: https://eformacio.gva.es/zona-publica/listado-ediciones-organizacion/94?lang=es&dates=1&datesEnroll=1
     nivel: 3
